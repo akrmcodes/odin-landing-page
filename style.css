@@ -84,13 +84,20 @@ button {
 }
 
 .quote {
-    height: 10vh;
     background-color: #d5d7d8;
     display: flex;
     position: relative;
+    padding: 100px 150px;
 }
 .quote h5 {
     position: absolute;
     right: 10%;
     bottom: 10%;
+}
+
+.sign-up {
+    margin: 50px 100px;
+    background-color: #0661f3;
+    color: white;
+    padding: 20px 40px;
 }
