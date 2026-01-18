@@ -10,13 +10,16 @@
 }
 
 nav {
-    padding:  10px 100px;
-    color: white;
-    background-color: #1f2937;
     height: 20px;
-    display: flex;
     justify-content: space-between;
     gap: 10px;
+}
+
+.hero-section ,nav {
+    background-color: #1f2937;
+    color: white;
+    display: flex;
+    padding: 20px 100px ;
 }
 ul{
     list-style: none;
@@ -30,22 +33,28 @@ ul li a {
 
 
 .hero-section  {
-    padding: 20px 100px ;
     height: 40vh;
-    background-color: #1f2937;
-    color: white;
-    display: flex;
 }
 .text-section {
     margin-top: 50px;
 }
 
+.text-section p {
+    color: #c5c6c7;
+}
 button {
+    color: white;
     margin-top: 20px;
     background-color: #3882f6;
     border-radius: 5px;
     border: none;
     padding: 10px 25px;
+}
+
+button:hover {
+    background-color: #0661f3;
+    cursor: pointer;
+    transition: 1s;
 }
 
 .image-section{
